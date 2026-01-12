@@ -1,0 +1,4 @@
+machine_id,capabilities,time_to_complete
+1,"[fg1,fg2]",1
+2,"[fg2,fg3]",2
+3,"[fg1,fg3]",1
